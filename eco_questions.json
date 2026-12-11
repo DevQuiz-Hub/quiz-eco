@@ -1,0 +1,580 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+    {
+      "id": "ia_q1",
+      "type": "single_choice",
+      "question": "Según el Real Decreto 95/2022 y el Decreto 36/2022 de la Comunidad de Madrid, ¿cuáles son las tres áreas en las que se configura el currículo de Educación Infantil?",
+      "options": [
+        "Crecimiento en Armonía, Descubrimiento y Exploración del Entorno, y Comunicación y Representación de la Realidad.",
+        "Identidad y Autonomía Personal, Medio Físico y Social, y Comunicación y Lenguajes.",
+        "Desarrollo Psicomotor, Expresión Oral y Escrita, y Lenguaje Lógico-Matemático.",
+        "Desarrollo Socioafectivo, Conocimiento del Medio, y Expresión Artística y Corporal."
+      ],
+      "correct_answer": "Crecimiento en Armonía, Descubrimiento y Exploración del Entorno, y Comunicación y Representación de la Realidad.",
+      "explanation": "Tanto el artículo 8 del R.D. 95/2022 a nivel estatal como el Decreto 36/2022 a nivel autonómico en la Comunidad de Madrid establecen que las tres áreas complementarias de la etapa de Educación Infantil son Crecimiento en armonía, Descubrimiento y exploración del entorno, y Comunicación y representación de la realidad.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 1,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q2",
+      "type": "single_choice",
+      "question": "¿Cuál es la diferencia fundamental entre los conceptos de «expresión» y «comunicación» en la primera infancia?",
+      "options": [
+        "La comunicación persigue un intercambio o bilateralidad con intencionalidad de obtener respuesta, mientras que la expresión es la exteriorización de sensaciones o deseos sin tener necesariamente intención comunicativa.",
+        "La expresión requiere siempre de un código verbal articulado, mientras que la comunicación se limita al plano gestual y corporal.",
+        "La expresión es un proceso exclusivamente consciente, mientras que la comunicación es siempre inconsciente e involuntaria.",
+        "No existe diferencia conceptual entre ambos términos, ya que toda manifestación sonora o gestual del bebé implica bilateralidad."
+      ],
+      "correct_answer": "La comunicación persigue un intercambio o bilateralidad con intencionalidad de obtener respuesta, mientras que la expresión es la exteriorización de sensaciones o deseos sin tener necesariamente intención comunicativa.",
+      "explanation": "La comunicación implica establecer correspondencia entre un emisor y un receptor buscando intercambio o respuesta; en cambio, la expresión consiste en exteriorizar sensaciones, impulsos o deseos (como cuando un bebé ejercita su aparato fonador diciendo «gugugu» sin intención de comunicar nada).",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 2,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q3",
+      "type": "single_choice",
+      "question": "Según la propuesta de Halliday sobre las funciones comunicativas del lenguaje, ¿qué caracteriza a la Fase II (de 18 a 24 meses)?",
+      "options": [
+        "Es una etapa de transición donde las funciones se combinan y reagrupan en pragmática, matética e informativa, comenzando la estructura gramatical y el diálogo.",
+        "Se distinguen siete funciones independientes: instrumental, reguladora, interactiva, personal, heurística, imaginativa y ritual.",
+        "Se inicia el sistema adulto del lenguaje organizado únicamente en dos funciones básicas: la ideacional y la interpersonal.",
+        "Predomina exclusivamente el periodo prelingüístico basado en el llanto, la succión y la ecolalia sin intencionalidad léxica."
+      ],
+      "correct_answer": "Es una etapa de transición donde las funciones se combinan y reagrupan en pragmática, matética e informativa, comenzando la estructura gramatical y el diálogo.",
+      "explanation": "En la Fase II (18-24 meses), etapa de transición, las siete funciones de la Fase I se reagrupan en la función pragmática (instrumental, reguladora e interactiva), la matética (personal, heurística e imaginativa) y aparece hacia los 22 meses la función informativa.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 3,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q4",
+      "type": "single_choice",
+      "question": "¿Qué rama o nivel de estudio del lenguaje se encarga de analizar la relación de los signos con quienes los usan y con las circunstancias en que se emplean, descubriendo la intención comunicativa, ironías o dobles sentidos?",
+      "options": [
+        "La pragmática.",
+        "La morfosintaxis.",
+        "La semántica.",
+        "La fonología."
+      ],
+      "correct_answer": "La pragmática.",
+      "explanation": "Mientras que la fonología estudia los sonidos, la semántica el significado y la morfosintaxis la estructura interna de palabras y oraciones, la pragmática analiza la funcionalidad y utilidad del lenguaje en la interacción y el contexto comunicativo.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 4,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q5",
+      "type": "single_choice",
+      "question": "En relación con las teorías sobre la adquisición del lenguaje, ¿qué autor introdujo el concepto de LASS (Sistema de Apoyo para la Adquisición del Lenguaje) y el término «andamiaje»?",
+      "options": [
+        "Jerome Bruner.",
+        "Noam Chomsky.",
+        "Burrhus Frederic Skinner.",
+        "Lev Vygotsky."
+      ],
+      "correct_answer": "Jerome Bruner.",
+      "explanation": "Jerome Bruner centró sus estudios en la interacción social e introdujo el concepto de LASS (Language Acquisition Support System), señalando que requiere marcos de interacción social adecuados para funcionar, a lo que denominó andamiaje.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 5,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q6",
+      "type": "single_choice",
+      "question": "En el desarrollo evolutivo de la comunicación y el lenguaje infantil, ¿qué son las «holofrases» propias de la etapa de lenguaje no combinatorio (13 a 26 meses)?",
+      "options": [
+        "Palabras aisladas que equivalen al significado de toda una frase contextualizada y que el niño acompaña de gestos y variaciones de entonación.",
+        "Combinaciones de dos o tres palabras sin nexos gramaticales como preposiciones, artículos o conjunciones.",
+        "Vocalizaciones reflejas sin significado emitidas en torno al primer mes de vida para ejercitar los órganos fonadores.",
+        "Oraciones complejas con subordinadas y adverbios temporales que aparecen entre los cuatro y cinco años."
+      ],
+      "correct_answer": "Palabras aisladas que equivalen al significado de toda una frase contextualizada y que el niño acompaña de gestos y variaciones de entonación.",
+      "explanation": "En la etapa de lenguaje no combinatorio (13-26 meses), el niño produce palabras que equivalen a una frase completa según el contexto (por ejemplo, decir «aba» para expresar «quiero bañarme» o «tengo sed»), denominadas holofrases.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 6,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q7",
+      "type": "single_choice",
+      "question": "¿En qué consiste el enfoque metodológico AICLE (o CLIL) en la enseñanza de una segunda lengua en Educación Infantil?",
+      "options": [
+        "En el aprendizaje integrado de contenidos y lenguas extranjeras, mostrando la lengua a partir de materias o contenidos reales y no de forma aislada.",
+        "En la traducción literal y sistemática de todo el vocabulario del aula desde la lengua materna al idioma extranjero antes de cada actividad.",
+        "En la mezcla simultánea de tres o más idiomas dentro de la misma asamblea para estimular la plasticidad cerebral del alumnado.",
+        "En el aprendizaje exclusivo de reglas gramaticales y fonéticas mediante fichas escritas antes de iniciar la expresión oral."
+      ],
+      "correct_answer": "En el aprendizaje integrado de contenidos y lenguas extranjeras, mostrando la lengua a partir de materias o contenidos reales y no de forma aislada.",
+      "explanation": "El enfoque CLIL/AICLE (Aprendizaje Integrado de Contenidos y Lenguas Extranjeras) se basa en aprender lenguas a través de contenidos en situaciones reales y auténticas, generando una motivación intrínseca al encontrar utilidad inmediata.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 7,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q8",
+      "type": "single_choice",
+      "question": "¿Qué diferencia a la «diglosia» de la «disglosia» según el temario?",
+      "options": [
+        "La diglosia es una situación sociolingüística donde conviven dos idiomas jerarquizados (uno de prestigio u oficial y otro relegado), mientras que la disglosia es una alteración orgánica del habla.",
+        "La diglosia es una dificultad funcional en la pronunciación de fonemas en mayores de 4 años, y la disglosia es el uso equilibrado de dos lenguas oficiales.",
+        "La diglosia es la pérdida regresiva del lenguaje en el trastorno del espectro autista, y la disglosia es la inhibición selectiva del habla ante desconocidos.",
+        "Ambas son sinónimos que designan el bilingüismo horizontal en comunidades con dos lenguas cooficiales."
+      ],
+      "correct_answer": "La diglosia es una situación sociolingüística donde conviven dos idiomas jerarquizados (uno de prestigio u oficial y otro relegado), mientras que la disglosia es una alteración orgánica del habla.",
+      "explanation": "El temario advierte expresamente de no confundir diglosia (situación sociolingüística de convivencia de dos lenguas con distinto estatus de prestigio y poder administrativo) con disglosia (alteración orgánica del habla).",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 8,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q9",
+      "type": "single_choice",
+      "question": "Dentro de las alteraciones de la articulación del habla, ¿cómo se define la «dislalia»?",
+      "options": [
+        "Como una dificultad funcional para producir o articular uno o varios fonemas en niños mayores de 4 años sin trastornos en el sistema nervioso ni deformaciones anatómicas en los órganos articulatorios.",
+        "Como una alteración del habla de base neurológica acompañada de disfonías y problemas de masticación y deglución.",
+        "Como un trastorno de la fluidez verbal caracterizado por repeticiones compulsivas de sílabas y bloqueos espasmódicos al hablar.",
+        "Como la ausencia total o parcial del lenguaje ya adquirido ante determinadas personas o situaciones sociales por causas psicológicas."
+      ],
+      "correct_answer": "Como una dificultad funcional para producir o articular uno o varios fonemas en niños mayores de 4 años sin trastornos en el sistema nervioso ni deformaciones anatómicas en los órganos articulatorios.",
+      "explanation": "La dislalia se clasifica como un trastorno funcional (a diferencia de la disartria, que es orgánico y neurológico) que afecta a la articulación de fonemas en mayores de 4 años sin daño neurológico ni malformación anatómica.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 9,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q10",
+      "type": "single_choice",
+      "question": "Dentro de los Sistemas Alternativos de Comunicación (SAC), ¿cuál de los siguientes pertenece al grupo de los «SAC sin ayuda» o sistemas de comunicación no asistida?",
+      "options": [
+        "El Programa de Comunicación Total de Benson Schaeffer.",
+        "El Sistema Pictográfico de Comunicación (SPC).",
+        "El Sistema Bliss.",
+        "Los tableros de comunicación con licornio."
+      ],
+      "correct_answer": "El Programa de Comunicación Total de Benson Schaeffer.",
+      "explanation": "Los SAC sin ayuda no requieren ningún material o aparato externo al propio usuario; entre ellos se incluyen la lengua de signos, la palabra complementada, la comunicación bimodal, la dactilología y el Programa de Comunicación Total de Benson Schaeffer. En cambio, SPC, Bliss y los tableros son SAC con ayuda.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 10,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q11",
+      "type": "single_choice",
+      "question": "En la clasificación de los métodos de lecto-escritura en Educación Infantil, ¿en qué modelo de procesamiento se sitúan los métodos «eclécticos o mixtos»?",
+      "options": [
+        "En un juego combinado de procesamientos de la información bottom up (ascendente) y top down (descendente) en la búsqueda del significado.",
+        "Exclusivamente dentro de los modelos ascendentes o bottom up, partiendo siempre de las letras y sílabas aisladas.",
+        "Exclusivamente dentro de los modelos descendentes o top down, partiendo siempre de frases completas y textos globales.",
+        "En modelos puramente motrices centrados únicamente en la copia caligráfica de trazos verticales y horizontales."
+      ],
+      "correct_answer": "En un juego combinado de procesamientos de la información bottom up (ascendente) y top down (descendente) en la búsqueda del significado.",
+      "explanation": "Según el temario, los métodos sintéticos son ascendentes (bottom up), los analíticos son descendentes (top down) y los eclécticos o mixtos combinan ambos procesamientos en la búsqueda del significado.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 11,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q12",
+      "type": "single_choice",
+      "question": "Dentro de los géneros de la poesía infantil, ¿qué son las «canciones rimadas» o «pre-cuentos»?",
+      "options": [
+        "Composiciones breves, repetitivas y monótonas sobre hechos cotidianos que se acompañan de movimientos rítmicos y gestos del adulto que el niño acaba imitando.",
+        "Dichos populares en los que se describe algo de manera encubierta para que sea adivinado por los niños.",
+        "Poemas de ritmo sencillo y temática nocturna centrados en la seguridad para ayudar a los bebés a relajarse y dormir.",
+        "Narraciones extensas en prosa protagonizadas por héroes antiguos y dioses que parten de un suceso histórico real."
+      ],
+      "correct_answer": "Composiciones breves, repetitivas y monótonas sobre hechos cotidianos que se acompañan de movimientos rítmicos y gestos del adulto que el niño acaba imitando.",
+      "explanation": "Las canciones rimadas (también llamadas pre-cuentos porque acercan al niño al mundo de los cuentos) hablan de hechos cotidianos, son breves, repetitivas y se acompañan de gestos y movimientos rítmicos.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 12,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q13",
+      "type": "single_choice",
+      "question": "Según las pautas de elección de un cuento en función de la edad, ¿qué caracteriza a los cuentos recomendados para niños y niñas de 3 a 5 años?",
+      "options": [
+        "Se atribuyen características humanas a los objetos, muestran preferencia por historias sencillas y de animales, y se incrementa la motivación por lo fantástico.",
+        "El argumento es muy sencillo, centrado únicamente en la palabra y el movimiento mediante pre-cuentos sin elementos fantásticos.",
+        "Se introducen historias muy complejas con gran cantidad de personajes y tramas paralelas sin necesidad de apoyo ilustrado.",
+        "Deben evitarse por completo las historias de animales o elementos mágicos para no generar confusión con la realidad cotidiana."
+      ],
+      "correct_answer": "Se atribuyen características humanas a los objetos, muestran preferencia por historias sencillas y de animales, y se incrementa la motivación por lo fantástico.",
+      "explanation": "Entre los 3 y 5 años se incrementa la motivación por lo fantástico, se atribuyen características humanas a los objetos (animismo) y gustan mucho las historias sencillas de animales y actividades cotidianas.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 13,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q14",
+      "type": "single_choice",
+      "question": "¿Cuál es la diferencia principal en Educación Infantil entre «psicomotricidad» y «expresión corporal»?",
+      "options": [
+        "Su finalidad: la psicomotricidad busca la integración y coordinación de las funciones motrices y psíquicas, mientras que la expresión corporal se centra en el proceso para expresarse y comunicarse mediante el cuerpo.",
+        "Los destinatarios: la psicomotricidad solo se aplica en el primer ciclo (0-3 años) y la expresión corporal exclusivamente en el segundo ciclo (3-6 años).",
+        "La participación del cuerpo: en la expresión corporal el cuerpo es el eje central, mientras que en la psicomotricidad solo intervienen las capacidades cognitivas y verbales.",
+        "El uso de técnicas: en la expresión corporal el acento recae exclusivamente en el resultado técnico perfecto, mientras que en la psicomotricidad se improvisa sin objetivos."
+      ],
+      "correct_answer": "Su finalidad: la psicomotricidad busca la integración y coordinación de las funciones motrices y psíquicas, mientras que la expresión corporal se centra en el proceso para expresarse y comunicarse mediante el cuerpo.",
+      "explanation": "El temario señala que la diferencia principal entre ambas es su finalidad: la psicomotricidad estimula la coordinación de funciones motrices y psíquicas, mientras que la expresión corporal pone el acento en el proceso expresivo y comunicativo a través del cuerpo en movimiento.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 14,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q15",
+      "type": "single_choice",
+      "question": "¿Qué diferencia al «juego dramático» del «teatro infantil» en el aula de Educación Infantil?",
+      "options": [
+        "El juego dramático no tiene preparación previa, ni escenario concreto, ni público, siendo todos participantes activos; el teatro requiere preparación previa, personajes fijados y un auditorio que observa.",
+        "El juego dramático exige memorizar un guion escrito de antemano, mientras que el teatro infantil se basa siempre en la improvisación espontánea sin argumento.",
+        "El juego dramático prohíbe el uso de objetos cotidianos o lenguaje oral, limitándose exclusivamente al mimo silencioso.",
+        "El teatro infantil no tiene argumento ni personajes definidos, mientras que el juego dramático se representa siempre sobre un escenario formal ante las familias."
+      ],
+      "correct_answer": "El juego dramático no tiene preparación previa, ni escenario concreto, ni público, siendo todos participantes activos; el teatro requiere preparación previa, personajes fijados y un auditorio que observa.",
+      "explanation": "El teatro infantil se caracteriza por la preparación previa de una historia, personajes definidos, un escenario y un auditorio, mientras que en el juego dramático no hay preparación previa ni público y todos los niños y niñas participan activamente improvisando.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 15,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q16",
+      "type": "single_choice",
+      "question": "Según el temario, ¿qué es la «comunicación no verbal» y cuáles son los tipos de códigos que la integran?",
+      "options": [
+        "Es la comunicación que no utiliza palabras sino otros códigos, como los kinésicos o gestuales, los proxémicos o espaciales y los paralingüísticos.",
+        "Es exclusivamente la comunicación mediante pictogramas impresos y tableros electrónicos adaptados.",
+        "Es el conjunto de reglas sintácticas y morfológicas que permiten construir oraciones complejas sin contexto.",
+        "Es la transmisión de información únicamente a través de la escritura convencional y el alfabeto."
+      ],
+      "correct_answer": "Es la comunicación que no utiliza palabras sino otros códigos, como los kinésicos o gestuales, los proxémicos o espaciales y los paralingüísticos.",
+      "explanation": "El temario define la comunicación no verbal como aquella que no recurre a las palabras y señala los códigos kinésicos/gestuales, proxémicos/espaciales y paralingüísticos.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 16,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q17",
+      "type": "single_choice",
+      "question": "En la evolución de la comunicación y el lenguaje infantil, ¿qué ocurre durante el «periodo prelingüístico» (0 a 12 meses)?",
+      "options": [
+        "El bebé se comunica mediante conductas preverbales como el llanto, la sonrisa social, el balbuceo, las protoconversaciones y los gestos deícticos (protoimperativos y protodeclarativos), antes de dominar el sistema lingüístico adulto.",
+        "El niño domina ya las oraciones subordinadas, los tiempos verbales compuestos y los nexos gramaticales con fluidez.",
+        "La comunicación se limita únicamente a la lectura global de palabras y frases en entornos escolares.",
+        "Desaparece toda interacción social con el adulto y el niño solo emite sonidos vocálicos aislados sin valor afectivo."
+      ],
+      "correct_answer": "El bebé se comunica mediante conductas preverbales como el llanto, la sonrisa social, el balbuceo, las protoconversaciones y los gestos deícticos (protoimperativos y protodeclarativos), antes de dominar el sistema lingüístico adulto.",
+      "explanation": "Durante el primer año (periodo prelingüístico), el bebé establece intercambios comunicativos tempranos mediante llanto, miradas, sonrisa, protoconversaciones, balbuceo y gestos deícticos como los protoimperativos (pedir o actuar sobre un objeto) y protodeclarativos (compartir atención sobre algo).",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 17,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q18",
+      "type": "single_choice",
+      "question": "¿Qué caracteriza a la «etapa del lenguaje combinatorio» (a partir de los 24-26 meses)?",
+      "options": [
+        "El niño empieza a combinar dos o más palabras para formar enunciados y progresa en la morfosintaxis, la concordancia y el uso de estructuras más complejas y el diálogo.",
+        "El niño deja de utilizar el lenguaje oral y se expresa únicamente mediante señales corporales sin palabras.",
+        "Se produce un estancamiento completo del léxico y el niño se limita a repetir una única palabra con distinta entonación.",
+        "El lenguaje se reduce exclusivamente a la imitación mecánica de sonidos ambientales sin comprensión ni intención."
+      ],
+      "correct_answer": "El niño empieza a combinar dos o más palabras para formar enunciados y progresa en la morfosintaxis, la concordancia y el uso de estructuras más complejas y el diálogo.",
+      "explanation": "Tras la etapa de palabras aisladas u holofrases, el lenguaje combinatorio marca el paso hacia la combinación de palabras, la construcción progresiva de frases y el desarrollo gramatical y conversacional.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 18,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q19",
+      "type": "single_choice",
+      "question": "¿Qué son los «Sistemas Aumentativos de Comunicación» (SAC aumentativos) dentro de los Sistemas Alternativos y Aumentativos de Comunicación?",
+      "options": [
+        "Aquellos que complementan o apoyan el lenguaje oral existente cuando este es insuficiente o difícil de entender, favoreciendo su desarrollo o comprensión.",
+        "Aquellos que sustituyen por completo el lenguaje oral de manera definitiva sin permitir nunca su uso ni apoyo.",
+        "Programas destinados exclusivamente a la enseñanza de lenguas extranjeras en segundo ciclo de Educación Infantil.",
+        "Técnicas de expresión dramática centradas únicamente en la improvisación teatral sin apoyos visuales ni gestuales."
+      ],
+      "correct_answer": "Aquellos que complementan o apoyan el lenguaje oral existente cuando este es insuficiente o difícil de entender, favoreciendo su desarrollo o comprensión.",
+      "explanation": "En el temario, los sistemas aumentativos complementan o refuerzan el habla cuando esta resulta limitada o poco inteligible, facilitando la comunicación y el desarrollo lingüístico.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 19,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q20",
+      "type": "single_choice",
+      "question": "En los «SAC con ayuda» (comunicación asistida), ¿qué caracteriza al «Sistema Bliss»?",
+      "options": [
+        "Es un sistema gráfico basado en símbolos geométricos y significados conceptuales combinables que permiten construir ideas y conceptos abstractos más allá de la representación icónica directa.",
+        "Es un sistema basado exclusivamente en fotografías reales de objetos cotidianos del aula sin posibilidad de combinación.",
+        "Es un código gestual manual que no emplea ningún soporte gráfico ni tablero externo.",
+        "Es un método de lecto-escritura sintético centrado en la correspondencia grafema-fonema de las vocales."
+      ],
+      "correct_answer": "Es un sistema gráfico basado en símbolos geométricos y significados conceptuales combinables que permiten construir ideas y conceptos abstractos más allá de la representación icónica directa.",
+      "explanation": "El temario incluye el Sistema Bliss entre los SAC con ayuda, caracterizado por el uso de símbolos gráficos de base geométrica y conceptual que permiten generar significados y conceptos más abstractos.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 20,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q21",
+      "type": "single_choice",
+      "question": "Según el temario, ¿qué diferencia a los «métodos sintéticos» de los «métodos analíticos» o globales en la iniciación a la lecto-escritura?",
+      "options": [
+        "Los métodos sintéticos parten de unidades menores (letras, fonemas o sílabas) para llegar a unidades mayores (palabras y frases), mientras que los analíticos parten de unidades con significado global (palabras, frases o textos) para analizar luego sus partes.",
+        "Los métodos sintéticos parten siempre de cuentos completos y frases globales, mientras que los analíticos empiezan enseñando primero las consonantes aisladas.",
+        "Los métodos sintéticos se aplican exclusivamente en el primer ciclo (0-3 años) y los analíticos únicamente en Educación Primaria.",
+        "No existe diferencia entre ambos porque ambos siguen exactamente el mismo orden de unidades del texto a la letra."
+      ],
+      "correct_answer": "Los métodos sintéticos parten de unidades menores (letras, fonemas o sílabas) para llegar a unidades mayores (palabras y frases), mientras que los analíticos parten de unidades con significado global (palabras, frases o textos) para analizar luego sus partes.",
+      "explanation": "El temario distingue los métodos sintéticos (proceso ascendente desde elementos simples como letras o sílabas hacia unidades mayores) de los analíticos o globales (proceso descendente desde unidades con sentido global hacia sus componentes).",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 21,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q22",
+      "type": "single_choice",
+      "question": "Dentro de los géneros de tradición oral y literatura infantil, ¿qué son las «adivinanzas»?",
+      "options": [
+        "Acertijos o fórmulas breves, a menudo en verso o con rima, que proponen de forma ingeniosa o encubierta las pistas de algo para que el niño o la niña lo descubra.",
+        "Relatos extensos sobre orígenes míticos de pueblos y dioses transmitidos exclusivamente en prosa solemne.",
+        "Canciones de cuna destinadas a calmar el sueño mediante repeticiones suaves y ritmos lentos.",
+        "Instrucciones técnicas para el montaje de rincones de juego y materiales didácticos en el aula."
+      ],
+      "correct_answer": "Acertijos o fórmulas breves, a menudo en verso o con rima, que proponen de forma ingeniosa o encubierta las pistas de algo para que el niño o la niña lo descubra.",
+      "explanation": "Las adivinanzas forman parte del repertorio tradicional infantil y plantean una descripción o pista encubierta que estimula la atención, el juego con el lenguaje y el descubrimiento.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 22,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q23",
+      "type": "single_choice",
+      "question": "Según las orientaciones del temario para elegir cuentos según la edad, ¿qué rasgos suelen tener los cuentos más adecuados para niños y niñas de 0 a 3 años?",
+      "options": [
+        "Historias muy breves y sencillas, vinculadas a rutinas y experiencias cercanas, con fuerte apoyo visual, sensorial, rítmico o repetitivo.",
+        "Novelas extensas con tramas complejas, múltiples subtramas y escasa relación con la vida cotidiana del bebé.",
+        "Textos largos sin imágenes ni ritmo sonoro centrados en abstracciones complejas.",
+        "Relatos exclusivamente de terror o conflicto psicológico prolongado pensados para la lectura silenciosa individual."
+      ],
+      "correct_answer": "Historias muy breves y sencillas, vinculadas a rutinas y experiencias cercanas, con fuerte apoyo visual, sensorial, rítmico o repetitivo.",
+      "explanation": "En los primeros años (0-3 años), el temario destaca la importancia de cuentos breves, claros, ligados a lo cercano y a las rutinas, apoyados en lo visual, lo sonoro y lo repetitivo.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 23,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q24",
+      "type": "single_choice",
+      "question": "¿Qué papel cumple el adulto o educador en la «expresión corporal» y en el «juego dramático» en Educación Infantil?",
+      "options": [
+        "Acompaña, crea un clima de confianza y seguridad, propone estímulos o espacios y respeta la espontaneidad y participación infantil sin imponer modelos rígidos ni convertirlo en una exhibición.",
+        "Sustituye por completo la iniciativa de los niños y niñas dirigiendo cada gesto y palabra como en un ensayo adulto.",
+        "Evalúa la actuación con criterios competitivos de rendimiento técnico frente al resto del grupo.",
+        "Se limita a observar en silencio sin intervenir en la organización del espacio ni en la seguridad del grupo."
+      ],
+      "correct_answer": "Acompaña, crea un clima de confianza y seguridad, propone estímulos o espacios y respeta la espontaneidad y participación infantil sin imponer modelos rígidos ni convertirlo en una exhibición.",
+      "explanation": "En el temario, la intervención educativa en expresión corporal y juego dramático prioriza el clima afectivo, la seguridad, la disponibilidad de recursos/espacios y el protagonismo expresivo de los niños y niñas frente al exhibicionismo.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 24,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q25",
+      "type": "single_choice",
+      "question": "En el ámbito de los lenguajes de expresión y representación en Educación Infantil, ¿qué caracteriza al «lenguaje plástico»?",
+      "options": [
+        "Es un lenguaje expresivo y comunicativo que utiliza elementos plásticos y visuales (como el color, la forma, la línea, la textura, el volumen y el espacio) y diversos materiales y técnicas para representar y crear.",
+        "Es un lenguaje exclusivamente verbal y oral basado en la articulación fonológica y la sintaxis.",
+        "Es un sistema de notación musical basado únicamente en pentagramas, figuras rítmicas y alturas de sonido.",
+        "Es un código numérico formal restringido al cálculo aritmético y a la lógica simbólica."
+      ],
+      "correct_answer": "Es un lenguaje expresivo y comunicativo que utiliza elementos plásticos y visuales (como el color, la forma, la línea, la textura, el volumen y el espacio) y diversos materiales y técnicas para representar y crear.",
+      "explanation": "Dentro del área vinculada a la comunicación y representación de la realidad, el lenguaje plástico permite explorar y representar mediante elementos visuales y materiales/técnicas plásticas.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 25,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q26",
+      "type": "single_choice",
+      "question": "En la etapa del «lenguaje telegráfico» o combinatorio inicial (en torno a los 18-24/26 meses), ¿qué rasgo caracteriza a las combinaciones de palabras del niño?",
+      "options": [
+        "Combina dos o más palabras clave (generalmente sustantivos, verbos o adjetivos) omitiendo nexos gramaticales como artículos, preposiciones o conjunciones, conservando un orden significativo.",
+        "Emplea oraciones compuestas coordinadas y subordinadas con concordancia perfecta de género, número y tiempo verbal.",
+        "Sustituye todas las palabras por gestos señaladores sin emitir ningún sonido articulado.",
+        "Utiliza exclusivamente palabras inventadas sin referente real ni relación con el entorno inmediato."
+      ],
+      "correct_answer": "Combina dos o más palabras clave (generalmente sustantivos, verbos o adjetivos) omitiendo nexos gramaticales como artículos, preposiciones o conjunciones, conservando un orden significativo.",
+      "explanation": "En el tránsito hacia el lenguaje combinatorio, el niño agrupa palabras con carga de contenido prescindiendo de elementos funcionales o nexos, expresando relaciones semánticas claras según el contexto.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 26,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q27",
+      "type": "single_choice",
+      "question": "Según el temario, ¿qué diferencia existe entre «lenguaje alternativo» y «lenguaje aumentativo» dentro de los SAAC?",
+      "options": [
+        "El sistema alternativo sustituye al lenguaje oral cuando este no existe o no es funcional, mientras que el sistema aumentativo complementa o apoya un habla insuficiente o difícil de comprender.",
+        "El sistema alternativo se usa solo para aprender idiomas extranjeros y el sistema aumentativo solo para la lectura comprensiva.",
+        "El sistema alternativo requiere siempre dispositivos electrónicos y el sistema aumentativo nunca utiliza apoyos visuales.",
+        "No hay diferencia entre ambos conceptos y se aplican indistintamente ante cualquier trastorno de fluidez."
+      ],
+      "correct_answer": "El sistema alternativo sustituye al lenguaje oral cuando este no existe o no es funcional, mientras que el sistema aumentativo complementa o apoya un habla insuficiente o difícil de comprender.",
+      "explanation": "El temario diferencia los sistemas alternativos (dirigidos a suplir la ausencia o falta de funcionalidad del habla) de los aumentativos (orientados a reforzar o complementar el habla existente para favorecer su comprensión o desarrollo).",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 27,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q28",
+      "type": "single_choice",
+      "question": "¿Qué son los «códigos paralingüísticos» dentro de la comunicación no verbal?",
+      "options": [
+        "Aspectos vocales que acompañan al habla sin ser palabras en sí mismas, como el tono, el volumen, el ritmo, las pausas o la entonación.",
+        "La distancia física y la organización espacial que mantienen los interlocutores durante una interacción.",
+        "Los movimientos de las manos, las expresiones faciales y las posturas corporales.",
+        "Los símbolos pictográficos impresos en tableros de comunicación asistida."
+      ],
+      "correct_answer": "Aspectos vocales que acompañan al habla sin ser palabras en sí mismas, como el tono, el volumen, el ritmo, las pausas o la entonación.",
+      "explanation": "Dentro de los códigos no verbales mencionados en el temario, los elementos paralingüísticos regulan cómo se emite la voz (tono, entonación, ritmo, intensidad o pausas) y matizan el sentido del mensaje.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 28,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q29",
+      "type": "single_choice",
+      "question": "En las teorías de adquisición del lenguaje, ¿qué postura defiende el enfoque «innatista» o generativista asociado a Noam Chomsky?",
+      "options": [
+        "Que los seres humanos nacen con una predisposición biológica y un mecanismo innato (como el LAD o dispositivo para la adquisición del lenguaje) que permite adquirir la gramática de una lengua a partir de los estímulos del entorno.",
+        "Que el lenguaje se adquiere exclusivamente mediante condicionamiento operante, imitación y reforzamiento externo de los adultos.",
+        "Que el lenguaje depende únicamente de la maduración de los músculos orofaciales sin relación con el pensamiento ni la interacción.",
+        "Que el lenguaje solo aparece tras dominar previamente la lectura y la escritura alfabética."
+      ],
+      "correct_answer": "Que los seres humanos nacen con una predisposición biológica y un mecanismo innato (como el LAD o dispositivo para la adquisición del lenguaje) que permite adquirir la gramática de una lengua a partir de los estímulos del entorno.",
+      "explanation": "El enfoque innatista/generativista de Noam Chomsky sostiene la existencia de una dotación biológica específica para el lenguaje que interactúa con la exposición lingüística del medio.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 29,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "ia_q30",
+      "type": "single_choice",
+      "question": "En la intervención educativa con cuentos y literatura infantil en Educación Infantil, ¿qué criterio resulta clave al seleccionar y narrar cuentos en el aula?",
+      "options": [
+        "Adecuar la extensión, el vocabulario, la complejidad argumental y los recursos expresivos (voz, gestos, ilustraciones y participación) a la edad y momento evolutivo del grupo.",
+        "Leer siempre textos largos sin ilustraciones ni cambios de entonación para exigir máxima atención pasiva desde el primer año.",
+        "Priorizar tramas complejas y abstractas desde los 0 a 3 años para adelantar contenidos propios de etapas posteriores.",
+        "Impedir que los niños y niñas intervengan, pregunten o anticipen sucesos durante la narración."
+      ],
+      "correct_answer": "Adecuar la extensión, el vocabulario, la complejidad argumental y los recursos expresivos (voz, gestos, ilustraciones y participación) a la edad y momento evolutivo del grupo.",
+      "explanation": "El temario orienta a ajustar los cuentos y su mediación didáctica a las características evolutivas, intereses y capacidades de comprensión de los niños y niñas en cada franja de edad.",
+      "meta": {
+        "tema": "Expresión y comunicación",
+        "original_question_number": 30,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    }
+  ]
+}
