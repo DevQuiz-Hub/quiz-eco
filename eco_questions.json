@@ -1,4 +1,12 @@
-[
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+
   {
     "id": "eco_u1_q1",
     "type": "single_choice",
@@ -1137,4 +1145,5 @@
     },
     "correct_index": 3
   }
-]
+  ]
+}
